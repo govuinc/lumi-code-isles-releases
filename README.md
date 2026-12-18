@@ -2,7 +2,7 @@
 
 Lumi Code is a coding adventure game for kids aged 5 to 12.
 
-Get the latest version from **[Releases](https://github.com/govuinc/lumi-code-releases/releases/latest)**:
+Get the latest version from **[Releases](https://github.com/govuinc/lumi-code-isles-releases/releases/latest)**:
 
 - **Mac:** download the `.dmg`, open it, and drag Lumi Code into Applications. It works on Apple Silicon and Intel Macs running macOS 12 or later. The app is signed and notarised by Apple.
 
